@@ -1,16 +1,19 @@
-## Hi there 👋
+👋 Hi, I'm Sandya Shree  
 
-<!--
-**sandya-88/sandya-88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I'm an engineering student passionate about Java, AI projects, and problem solving.  
+💻 Currently gaining knowledge on AI/ML and working on my project Ad Click Fraud Detection.   
+🎯 My goal: To become a strong problem solver and build impactful software solutions.  
+🐼 Fun fact: I love Oops.   
 
-Here are some ideas to get you started:
+---
+ 🌐 Connect with me:
+- 📧 Email: sandyashree116@gmail.com  
+- 💼 [LinkedIn](https://www.linkedin.com/in/sandya-shree/)      
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+ 🧠 Tech Stack
+- Languages: Java, C, Python 
+- Tools: SQL, Power BI, VS Code, Docker & GitHub   
+- Currently exploring: Machine Learning models on Hugging Face 🤖  
+---
+⭐️ *“Code. Create. Collaborate.”*
